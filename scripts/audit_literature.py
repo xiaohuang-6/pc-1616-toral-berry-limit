@@ -199,11 +199,10 @@ def main() -> None:
         {"id": "MAN-12", "source": "https://openrsi.foundation/openrsi-physics/commons/p/PC-001616/", "scope": "Official PC-1616 problem card fetched 2026-12-29 (last checked 2026-11-30, status open)."},
     ]
 
-    # Optionally check private PDF presence if PC1616_PDF_DIR is provided (not stored in output!).
+    # Optionally verify private PDF presence on stdout only (never write env-dependent keys into JSON).
     pdf_dir_env = os.environ.get("PC1616_PDF_DIR", "").strip()
-    local_pdf_count = None
     if pdf_dir_env and Path(pdf_dir_env).is_dir():
-        local_pdf_count = len(list(Path(pdf_dir_env).glob("*.pdf")))
+        print(f"PRIVATE_PDF_CACHE_COUNT={len(list(Path(pdf_dir_env).glob('*.pdf')))}")
 
     flagged_ids = [e["id"] for e in checked if e["flagged"]]
     report = {
@@ -216,8 +215,6 @@ def main() -> None:
         "checked_by_calculation": checked,
         "manual_reading_only": manual_only,
     }
-    if local_pdf_count is not None:
-        report["private_pdf_cache_verified_count"] = local_pdf_count
     C.write_json(C.DATA_DIR / "audit_report.json", report)
     print(f"AUDIT PASS: {len(checked)} checked_by_calculation ({len(flagged_ids)} flagged: {flagged_ids}), {len(manual_only)} manual_reading_only")
 

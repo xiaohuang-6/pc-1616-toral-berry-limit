@@ -171,7 +171,6 @@
     }
   ],
   "manual_reading_only_count": 12,
-  "private_pdf_cache_verified_count": 11,
   "versions": {
     "arb_dps": "80",
     "flint": "0.9.0",
