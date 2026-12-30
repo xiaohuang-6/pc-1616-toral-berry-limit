@@ -1,5 +1,5 @@
 {
-  "contrast_with_2026_lit": "Xie & Zhang (arXiv:2610.37423v2, 20 Nov 2026) prove uniform L^6 boundedness on T^2; Theorem 2 proves L^6 diverges in d=3 (and L^4 diverges in d>=5, exceeds 3 + 128*p_{S^3}^{*4}(0) in d=4 odd E).",
+  "contrast_with_2026_lit": "Xie & Zhang (arXiv:2610.37423v2, 20 Nov 2026) prove uniform L^6 boundedness on T^2; Theorem 2 proves limsup int_{T^3} phi_E^6 dx = +inf unconditionally (and L^8 diverges in d=3, L^6 in d=4, L^4 in d>=5, and liminf int_{T^4} phi_E^4 dx >= 3 + 256/pi^4 along any odd-E Berry-limit sequence).",
   "convergence_threshold_k_crit": "d/(d - 1)",
   "d3_bspline_integrals": [
     {
@@ -71,7 +71,8 @@
       "exact_m4": 9.984375,
       "excess_exact": 6.984375,
       "excess_over_sigma1_sq": 2.7282714843749996,
-      "sigma1_over_E": 1.6
+      "sigma1_over_E": 1.6,
+      "uncond_ball_lb": 0.0779820594653974
     },
     {
       "E": 21,
@@ -80,7 +81,8 @@
       "exact_m4": 10.2421875,
       "excess_exact": 7.2421875,
       "excess_over_sigma1_sq": 3.118949890136719,
-      "sigma1_over_E": 1.5238095238095237
+      "sigma1_over_E": 1.5238095238095237,
+      "uncond_ball_lb": 0.07073202672598404
     },
     {
       "E": 23,
@@ -89,7 +91,8 @@
       "exact_m4": 7.734375,
       "excess_exact": 4.734375,
       "excess_over_sigma1_sq": 4.348063151041667,
-      "sigma1_over_E": 1.0434782608695652
+      "sigma1_over_E": 1.0434782608695652,
+      "uncond_ball_lb": 0.033168172740480936
     },
     {
       "E": 25,
@@ -98,7 +101,8 @@
       "exact_m4": 8.213709677419354,
       "excess_exact": 5.213709677419354,
       "excess_over_sigma1_sq": 3.390810144003222,
-      "sigma1_over_E": 1.24
+      "sigma1_over_E": 1.24,
+      "uncond_ball_lb": 0.046837974466404315
     },
     {
       "E": 29,
@@ -107,7 +111,8 @@
       "exact_m4": 6.4475,
       "excess_exact": 3.4475,
       "excess_over_sigma1_sq": 3.2214972222222213,
-      "sigma1_over_E": 1.0344827586206897
+      "sigma1_over_E": 1.0344827586206897,
+      "uncond_ball_lb": 0.03259877262877975
     },
     {
       "E": 31,
@@ -116,7 +121,8 @@
       "exact_m4": 6.92578125,
       "excess_exact": 3.92578125,
       "excess_over_sigma1_sq": 3.6842536926269536,
-      "sigma1_over_E": 1.032258064516129
+      "sigma1_over_E": 1.032258064516129,
+      "uncond_ball_lb": 0.032458713617230975
     },
     {
       "E": 33,
@@ -125,7 +131,8 @@
       "exact_m4": 10.0859375,
       "excess_exact": 7.0859375,
       "excess_over_sigma1_sq": 3.349212646484375,
-      "sigma1_over_E": 1.4545454545454546
+      "sigma1_over_E": 1.4545454545454546,
+      "uncond_ball_lb": 0.06444798302925404
     },
     {
       "E": 35,
@@ -134,7 +141,8 @@
       "exact_m4": 9.3515625,
       "excess_exact": 6.3515625,
       "excess_over_sigma1_sq": 3.3770243326822915,
-      "sigma1_over_E": 1.3714285714285714
+      "sigma1_over_E": 1.3714285714285714,
+      "uncond_ball_lb": 0.057292941648047074
     },
     {
       "E": 37,
@@ -143,7 +151,8 @@
       "exact_m4": 6.966585872576177,
       "excess_exact": 3.966585872576177,
       "excess_over_sigma1_sq": 3.760565138197221,
-      "sigma1_over_E": 1.027027027027027
+      "sigma1_over_E": 1.027027027027027,
+      "uncond_ball_lb": 0.032130573715997604
     },
     {
       "E": 39,
@@ -152,7 +161,8 @@
       "exact_m4": 10.171875,
       "excess_exact": 7.171875,
       "excess_over_sigma1_sq": 3.478450852997449,
-      "sigma1_over_E": 1.435897435897436
+      "sigma1_over_E": 1.435897435897436,
+      "uncond_ball_lb": 0.06280606367199988
     }
   ],
   "d4_odd_E_jacobi_excess_const": {
@@ -735,6 +745,84 @@
       "d": 6
     }
   ],
+  "spike_scaling_and_ball_bound": {
+    "formula": "|S_E^{(d)}| * p_{S^{d-1}}^{*2k}(0) * N_E^k * E^{-d/2}",
+    "regimes": [
+      {
+        "d": 3,
+        "equal_iff_critical": false,
+        "k": 2,
+        "old_erroneous_E_exp": "0",
+        "ratio_exp_true_over_old": "-1/2",
+        "regime": "subcritical",
+        "true_E_exp_using_N_asymp": "-1/2",
+        "two_k": 4,
+        "uncond_ball_coeff_exact": "pi/2592",
+        "uncond_ball_coeff_float": 0.0012120342027738399
+      },
+      {
+        "d": 3,
+        "equal_iff_critical": true,
+        "k": 3,
+        "old_erroneous_E_exp": "0",
+        "ratio_exp_true_over_old": "0",
+        "regime": "critical",
+        "true_E_exp_using_N_asymp": "0",
+        "two_k": 6,
+        "uncond_ball_coeff_exact": "pi/10368",
+        "uncond_ball_coeff_float": 0.00030300855069345997
+      },
+      {
+        "d": 3,
+        "equal_iff_critical": false,
+        "k": 4,
+        "old_erroneous_E_exp": "0",
+        "ratio_exp_true_over_old": "1/2",
+        "regime": "supercritical",
+        "true_E_exp_using_N_asymp": "1/2",
+        "two_k": 8,
+        "uncond_ball_coeff_exact": "pi/41472",
+        "uncond_ball_coeff_float": 7.575213767336499e-05
+      },
+      {
+        "d": 4,
+        "equal_iff_critical": true,
+        "k": 2,
+        "old_erroneous_E_exp": "0",
+        "ratio_exp_true_over_old": "0",
+        "regime": "critical",
+        "true_E_exp_using_N_asymp": "0",
+        "two_k": 4,
+        "uncond_ball_coeff_exact": "pi**2/41472",
+        "uncond_ball_coeff_float": 0.0002379823592083661
+      },
+      {
+        "d": 4,
+        "equal_iff_critical": false,
+        "k": 3,
+        "old_erroneous_E_exp": "0",
+        "ratio_exp_true_over_old": "1",
+        "regime": "supercritical",
+        "true_E_exp_using_N_asymp": "1",
+        "two_k": 6,
+        "uncond_ball_coeff_exact": "pi**2/165888",
+        "uncond_ball_coeff_float": 5.9495589802091524e-05
+      },
+      {
+        "d": 5,
+        "equal_iff_critical": false,
+        "k": 2,
+        "old_erroneous_E_exp": "0",
+        "ratio_exp_true_over_old": "1/2",
+        "regime": "supercritical",
+        "true_E_exp_using_N_asymp": "1/2",
+        "two_k": 4,
+        "uncond_ball_coeff_exact": "pi**2/233280",
+        "uncond_ball_coeff_float": 4.2307974970376195e-05
+      }
+    ],
+    "uncond_ball_formula": "|S_E^{(d)}| * 2^{-2k} * omega_d * 6^{-d} * N_E^k * E^{-d/2}"
+  },
   "theorem": "T2_origin_spike_moment_separation",
   "versions": {
     "arb_dps": "80",

@@ -185,7 +185,7 @@ def main() -> None:
     })
 
     manual_only = [
-        {"id": "MAN-01", "source": "https://arxiv.org/abs/1712.03431", "scope": "Card source 1: M. Ingremeau, v3 (5 Nov 2020), Tunisian J. Math. 3 (2021) 481-515; pp. 1, 2, 4, 13 PNG-inspected."},
+        {"id": "MAN-01", "source": "https://arxiv.org/abs/1712.03431", "scope": "Card source 1: M. Ingremeau, v3 (5 Nov 2020), Tunisian J. Math. 3 (2021) 481-515; pp. 1, 2, 4, 13, 14, 15 PNG-inspected."},
         {"id": "MAN-02", "source": "https://arxiv.org/abs/2502.01291", "scope": "Card source 2: A. Enciso, A. Garcia-Ruiz, D. Peralta-Salas, v1 (3 Feb 2025); p. 6 PNG-inspected & App. A.3 read."},
         {"id": "MAN-03", "source": "https://arxiv.org/abs/1303.2881", "scope": "J. Bourgain, v1 (12 Mar 2013), Isr. J. Math. 201 (2014) 611-630; p. 15 PNG-inspected (Lemma 5, Remark 1)."},
         {"id": "MAN-04", "source": "https://arxiv.org/abs/1511.04382", "scope": "J. Buckley & I. Wigman, v3 (9 Feb 2016), Ann. Inst. Henri Poincare 17 (2016) 3027-3062; p. 23 PNG-inspected (Claim 6.3 Eq. (6.35))."},

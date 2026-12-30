@@ -234,8 +234,222 @@
       "var_phi2": 4.267857142857143
     }
   ],
-  "minor_arc_sufficiency_statement": "If mu_{E_{n_j}} ->* sigma_{S^{d-1}} and for every fixed K, B there exist measurable weights w_{j,K,B}: T^d -> [0,1] with int(1 - w_{j,K,B}) -> 0 such that all w-weighted joint moments of the K-cap amplitudes alpha_k(x) of degree <= B converge to the complex Gaussian moments prod_k 1_{r_k=s_k} r_k!, then sigma_{T^d}((phi_{n_j})) = {mu_Berry}.",
+  "half_sphere_antipodal_cap_checks": {
+    "d2_psi_K_covariance_convergence": [
+      {
+        "K": 4,
+        "cov_r1": 0.7651974981,
+        "cov_r2": 0.22384642,
+        "err_r1": 1.884e-07,
+        "err_r2": 4.43591e-05,
+        "var_at_0": 1.0
+      },
+      {
+        "K": 16,
+        "cov_r1": 0.7651976866,
+        "cov_r2": 0.2238907791,
+        "err_r1": 0.0,
+        "err_r2": 0.0,
+        "var_at_0": 1.0
+      },
+      {
+        "K": 64,
+        "cov_r1": 0.7651976866,
+        "cov_r2": 0.2238907791,
+        "err_r1": 0.0,
+        "err_r2": 0.0,
+        "var_at_0": 1.0
+      }
+    ],
+    "shell_checks": [
+      {
+        "E": 25,
+        "K_half_sphere": 4,
+        "N": 12,
+        "d": 2,
+        "delta_K": 0.76536686,
+        "half_sphere_variances": [
+          0.66666667,
+          1.33333333,
+          0.66666667,
+          1.33333333
+        ],
+        "max_half_sphere_E_ak_al": 0.0,
+        "parseval_m0_y10_err_sq": 0.0458657518,
+        "parseval_m0_y10_upper_bound": 0.5857864376,
+        "sum_antipodal_cov_E_ak_akmK": 4.0,
+        "sum_half_sphere_variances_2K_norm": 4.0,
+        "sum_half_sphere_variances_wrong_K_norm": 2.0,
+        "total_caps_2K": 8
+      },
+      {
+        "E": 25,
+        "K_half_sphere": 8,
+        "N": 12,
+        "d": 2,
+        "delta_K": 0.39018064,
+        "half_sphere_variances": [
+          0.0,
+          1.33333333,
+          1.33333333,
+          1.33333333,
+          0.0,
+          1.33333333,
+          1.33333333,
+          1.33333333
+        ],
+        "max_half_sphere_E_ak_al": 0.0,
+        "parseval_m0_y10_err_sq": 0.007372789,
+        "parseval_m0_y10_upper_bound": 0.152240935,
+        "sum_antipodal_cov_E_ak_akmK": 8.0,
+        "sum_half_sphere_variances_2K_norm": 8.0,
+        "sum_half_sphere_variances_wrong_K_norm": 4.0,
+        "total_caps_2K": 16
+      },
+      {
+        "E": 65,
+        "K_half_sphere": 4,
+        "N": 16,
+        "d": 2,
+        "delta_K": 0.76536686,
+        "half_sphere_variances": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "max_half_sphere_E_ak_al": 0.0,
+        "parseval_m0_y10_err_sq": 0.0217891228,
+        "parseval_m0_y10_upper_bound": 0.5857864376,
+        "sum_antipodal_cov_E_ak_akmK": 4.0,
+        "sum_half_sphere_variances_2K_norm": 4.0,
+        "sum_half_sphere_variances_wrong_K_norm": 2.0,
+        "total_caps_2K": 8
+      },
+      {
+        "E": 65,
+        "K_half_sphere": 8,
+        "N": 16,
+        "d": 2,
+        "delta_K": 0.39018064,
+        "half_sphere_variances": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "max_half_sphere_E_ak_al": 0.0,
+        "parseval_m0_y10_err_sq": 0.0025155076,
+        "parseval_m0_y10_upper_bound": 0.152240935,
+        "sum_antipodal_cov_E_ak_akmK": 8.0,
+        "sum_half_sphere_variances_2K_norm": 8.0,
+        "sum_half_sphere_variances_wrong_K_norm": 4.0,
+        "total_caps_2K": 16
+      },
+      {
+        "E": 325,
+        "K_half_sphere": 4,
+        "N": 24,
+        "d": 2,
+        "delta_K": 0.76536686,
+        "half_sphere_variances": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "max_half_sphere_E_ak_al": 0.0,
+        "parseval_m0_y10_err_sq": 0.0254118403,
+        "parseval_m0_y10_upper_bound": 0.5857864376,
+        "sum_antipodal_cov_E_ak_akmK": 4.0,
+        "sum_half_sphere_variances_2K_norm": 4.0,
+        "sum_half_sphere_variances_wrong_K_norm": 2.0,
+        "total_caps_2K": 8
+      },
+      {
+        "E": 325,
+        "K_half_sphere": 8,
+        "N": 24,
+        "d": 2,
+        "delta_K": 0.39018064,
+        "half_sphere_variances": [
+          1.33333333,
+          0.66666667,
+          0.66666667,
+          1.33333333,
+          1.33333333,
+          0.66666667,
+          0.66666667,
+          1.33333333
+        ],
+        "max_half_sphere_E_ak_al": 0.0,
+        "parseval_m0_y10_err_sq": 0.0066905822,
+        "parseval_m0_y10_upper_bound": 0.152240935,
+        "sum_antipodal_cov_E_ak_akmK": 8.0,
+        "sum_half_sphere_variances_2K_norm": 8.0,
+        "sum_half_sphere_variances_wrong_K_norm": 4.0,
+        "total_caps_2K": 16
+      },
+      {
+        "E": 29,
+        "K_half_sphere": 4,
+        "N": 72,
+        "d": 3,
+        "half_sphere_variances": [
+          1.33333333,
+          1.11111111,
+          0.88888889,
+          0.66666667
+        ],
+        "max_half_sphere_E_ak_al": 0.0,
+        "sum_antipodal_cov_E_ak_akmK": 4.0,
+        "sum_half_sphere_variances_2K_norm": 4.0,
+        "sum_half_sphere_variances_wrong_K_norm": 2.0,
+        "total_caps_2K": 8
+      },
+      {
+        "E": 65,
+        "K_half_sphere": 4,
+        "N": 96,
+        "d": 3,
+        "half_sphere_variances": [
+          1.5,
+          1.16666667,
+          0.83333333,
+          0.5
+        ],
+        "max_half_sphere_E_ak_al": 0.0,
+        "sum_antipodal_cov_E_ak_akmK": 4.0,
+        "sum_half_sphere_variances_2K_norm": 4.0,
+        "sum_half_sphere_variances_wrong_K_norm": 2.0,
+        "total_caps_2K": 8
+      },
+      {
+        "E": 101,
+        "K_half_sphere": 4,
+        "N": 168,
+        "d": 3,
+        "half_sphere_variances": [
+          1.14285714,
+          1.04761905,
+          0.95238095,
+          0.85714286
+        ],
+        "max_half_sphere_E_ak_al": 0.0,
+        "sum_antipodal_cov_E_ak_akmK": 4.0,
+        "sum_half_sphere_variances_2K_norm": 4.0,
+        "sum_half_sphere_variances_wrong_K_norm": 2.0,
+        "total_caps_2K": 8
+      }
+    ]
+  },
+  "minor_arc_sufficiency_statement": "Following Ingremeau (arXiv:1712.03431v3, Sec. 4, pp. 14-15), partition S^{d-1} into 2K equal-measure antipodal measurable caps {I_k}_{k=-K+1}^K (sigma(I_k) = 1/(2K), sigma(dI_k) = 0, I_{k-K} = -I_k, max diam(I_k) -> 0) with {I_k}_{k=1}^K covering a half-sphere S^{d-1}_+ and antipodal representatives zeta^{(k-K)} = -zeta^{(k)}. Set alpha_k(x) = sqrt(2K/N_E) sum_{xi in E_E^k} e^{2pi i x.xi}, so alpha_{k-K} = conj(alpha_k) and psi_{x,E}(y) = (1/sqrt(2K)) sum_{k=-K+1}^K alpha_k(x) e^{i zeta^{(k)}.y} = sqrt(2/K) sum_{k=1}^K Re(alpha_k(x) e^{i zeta^{(k)}.y}). If mu_{E_{n_j}} ->* sigma_{S^{d-1}} and for each fixed K there exist measurable weights w_{j,K}: T^d -> [0,1] with Z_{j,K} = int w_{j,K} dx -> 1 such that all w_{j,K}-weighted joint moments of the half-sphere amplitudes (alpha_k)_{k=1}^K converge to prod_{k=1}^K 1_{r_k=s_k} r_k! (equivalently obtained by diagonalizing (K,B)-indexed weights w_{j,K,B}), then sigma_{T^d}((phi_{n_j})) = {mu_Berry} in H_s = C^s(R^d) (and C^inf(R^d)).",
   "theorem": "T4_excised_sufficiency_carleman_d3_moments_orbits",
+  "tv_normalized_weight_bound": "2*(1 - Z)",
   "tv_stability_ball_volume_coeffs": [
     {
       "E_1000_R_1_vol": "7.957747154594767e-5",

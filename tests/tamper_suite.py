@@ -1,5 +1,5 @@
 """Adversarial math, code, optimization-flag, and manifest SHA-256 tamper suite
-for PC-1616 (32 tests). Every single test MUST pass (i.e., reject the tamper)."""
+for PC-1616 (45 tests). Every single test MUST pass (i.e., reject the tamper)."""
 from __future__ import annotations
 
 import json
@@ -86,6 +86,17 @@ def main() -> None:
     expect_fail("C06_wrong_d3_S2_mod8_3", lambda: C.require(any(r["S2_count"] != 8 for r in t2["maximal_2torsion_spikes"] if r["d"] == 3 and r["E"] % 4 != 0 and r["mod8"] == 3), "bad"))
     expect_fail("C07_wrong_d4_odd_S2", lambda: C.require(any(r["S2_count"] != 2 for r in t2["maximal_2torsion_spikes"] if r["d"] == 4 and r["E"] % 2 == 1), "bad"))
     expect_fail("C08_d4_excess_const_zero", lambda: C.require(float(t2["d4_odd_E_jacobi_excess_const"]["value"]) <= 0.0, "bad"))
+    expect_fail(
+        "C09_wrong_spike_exponent_d3_k2",
+        lambda: C.require(
+            any(r["ratio_exp_true_over_old"] == "0" for r in t2["spike_scaling_and_ball_bound"]["regimes"] if r["d"] == 3 and r["k"] == 2),
+            "bad",
+        ),
+    )
+    expect_fail(
+        "C10_unconditional_ball_bound_violated",
+        lambda: C.require(any(r["uncond_ball_lb"] > r["exact_m4"] for r in t2["d4_exact_m4_vs_spike_bulk_lb"]), "bad"),
+    )
 
     # --- Group D: Theorem 3 & 4 mathematical tamper tests ---
     expect_fail("D01_d3_mod4_counterexample", lambda: C.require(t3["mod4_mod8_exhaustive_checks"]["d3_mod4_eq0_non_even"] > 0, "bad"))
@@ -96,6 +107,23 @@ def main() -> None:
     expect_fail("D06_wrong_B4_orbit_m4", lambda: C.require(T4.exact_bd_orbit_m4(4) == 3, "bad"))
     expect_fail("D07_carleman_false_convergence", lambda: C.require(float(t4["carleman_condition_normal"]["partial_sum_m1_to_50"]) < 1.0, "bad"))
     expect_fail("D08_d3_odd_E_nonzero_m3", lambda: C.require(any(r["m3"] != 0.0 for r in t4["d3_unconditional_moments_real_shells"] if r["E"] % 2 == 1), "bad"))
+    expect_fail(
+        "D09_antipodal_caps_independent",
+        lambda: C.require(
+            any(r["sum_antipodal_cov_E_ak_akmK"] == 0.0 for r in t4["half_sphere_antipodal_cap_checks"]["shell_checks"]),
+            "bad",
+        ),
+    )
+    expect_fail(
+        "D10_wrong_cap_norm_sqrt_K",
+        lambda: C.require(
+            any(
+                abs(r["sum_half_sphere_variances_wrong_K_norm"] - r["K_half_sphere"]) < 1e-6
+                for r in t4["half_sphere_antipodal_cap_checks"]["shell_checks"]
+            ),
+            "bad",
+        ),
+    )
 
     # --- Group E: Audit & hygiene & manifest SHA-256 tamper tests ---
     expect_ok("E01_audit_has_dynamic_flags", len(aud["flagged_ids"]) >= 2 and "AUD-02" in aud["flagged_ids"] and "AUD-06" in aud["flagged_ids"])

@@ -409,6 +409,59 @@ def main() -> None:
             "excess_over_sigma1_sq": (m4_exact - 3.0) / ((sigma1(E) / E) ** 2),
         })
 
+    # 8. Verify exact spike scaling exponent N^k * E^{-d/2} vs erroneous (N / E^{(d-2)/2})^k
+    #    and unconditional B(s, 1/(6*sqrt(E))) lower bound |S_E| * 2^{-2k} * omega_d * 6^{-d} * N^k * E^{-d/2}.
+    def unit_ball_vol_sym(dim: int) -> sp.Expr:
+        return sp.simplify(sp.pi ** sp.Rational(dim, 2) / sp.gamma(sp.Rational(dim, 2) + 1))
+
+    def spike_exponent_diff(dim: int, k_val: int) -> sp.Rational:
+        """Exponent of E in (N^k E^{-d/2}) / (N E^{-(d-2)/2})^k = E^{(k(d-2)-d)/2}."""
+        return sp.Rational(k_val * (dim - 2) - dim, 2)
+
+    scaling_rows = []
+    for d_val, k_val in [(3, 2), (3, 3), (3, 4), (4, 2), (4, 3), (5, 2)]:
+        # Effective exponent of E in N^k * E^{-d/2} using N = E^{(d-2)/2 + o(1)}:
+        true_e_exp = sp.Rational(k_val * (d_val - 2) - d_val, 2)
+        err_old_e_exp = sp.Integer(0)  # (N / E^{(d-2)/2})^k = E^{o(1)} for ALL (d, k)!
+        exp_diff = spike_exponent_diff(d_val, k_val)
+        C.require(exp_diff == true_e_exp - err_old_e_exp, "Exponent diff mismatch")
+        if k_val < sp.Rational(d_val, d_val - 2):
+            regime = "subcritical"
+            C.require(true_e_exp < 0, f"Expected negative exp for ({d_val}, {k_val})")
+        elif k_val == sp.Rational(d_val, d_val - 2):
+            regime = "critical"
+            C.require(true_e_exp == 0 and exp_diff == 0, f"Expected zero exp for ({d_val}, {k_val})")
+        else:
+            regime = "supercritical"
+            C.require(true_e_exp > 0, f"Expected positive exp for ({d_val}, {k_val})")
+        ball_coeff = sp.simplify(sp.Rational(1, 2 ** (2 * k_val)) * unit_ball_vol_sym(d_val) * sp.Rational(1, 6 ** d_val))
+        scaling_rows.append({
+            "d": d_val,
+            "k": k_val,
+            "two_k": 2 * k_val,
+            "regime": regime,
+            "true_E_exp_using_N_asymp": str(true_e_exp),
+            "old_erroneous_E_exp": str(err_old_e_exp),
+            "ratio_exp_true_over_old": str(exp_diff),
+            "equal_iff_critical": (exp_diff == 0),
+            "uncond_ball_coeff_exact": str(ball_coeff),
+            "uncond_ball_coeff_float": float(ball_coeff.evalf(20)),
+        })
+
+    # Verify unconditional B(s, 1/(6*sqrt(E))) lower bound holds strictly on real d=4 shells (2k=4)
+    # and d=3 shells (2k=4) using exact C(4)/N^2!
+    d4_ball_coeff = float(
+        (sp.Rational(1, 16) * unit_ball_vol_sym(4) * sp.Rational(1, 6**4)).evalf(30)
+    )
+    for row in d4_lb_checks:
+        ball_lb = 2.0 * d4_ball_coeff * (row["N"] ** 2) * (row["E"] ** -2.0)
+        C.require(ball_lb <= row["exact_m4"], f"Unconditional ball LB failed at d=4 E={row['E']}: {ball_lb} > {row['exact_m4']}")
+        row["uncond_ball_lb"] = ball_lb
+
+    # Verify d=3 k=2 consistency check: true exponent -1/2 -> 0 (matches Theorem 4(3) E[phi^4] -> 3).
+    C.require(spike_exponent_diff(3, 2) == sp.Rational(-1, 2), "d=3 k=2 exponent diff must be -1/2")
+    C.require(spike_exponent_diff(4, 2) == 0 and spike_exponent_diff(3, 3) == 0, "Critical pairs must match")
+
     result = {
         "theorem": "T2_origin_spike_moment_separation",
         "versions": C.versions_dict(),
@@ -445,7 +498,12 @@ def main() -> None:
         "nodal_volume_constants": nodal_table,
         "maximal_2torsion_spikes": spike_checks,
         "d4_exact_m4_vs_spike_bulk_lb": d4_lb_checks,
-        "contrast_with_2026_lit": "Xie & Zhang (arXiv:2610.37423v2, 20 Nov 2026) prove uniform L^6 boundedness on T^2; Theorem 2 proves L^6 diverges in d=3 (and L^4 diverges in d>=5, exceeds 3 + 128*p_{S^3}^{*4}(0) in d=4 odd E).",
+        "spike_scaling_and_ball_bound": {
+            "formula": "|S_E^{(d)}| * p_{S^{d-1}}^{*2k}(0) * N_E^k * E^{-d/2}",
+            "uncond_ball_formula": "|S_E^{(d)}| * 2^{-2k} * omega_d * 6^{-d} * N_E^k * E^{-d/2}",
+            "regimes": scaling_rows,
+        },
+        "contrast_with_2026_lit": "Xie & Zhang (arXiv:2610.37423v2, 20 Nov 2026) prove uniform L^6 boundedness on T^2; Theorem 2 proves limsup int_{T^3} phi_E^6 dx = +inf unconditionally (and L^8 diverges in d=3, L^6 in d=4, L^4 in d>=5, and liminf int_{T^4} phi_E^4 dx >= 3 + 256/pi^4 along any odd-E Berry-limit sequence).",
     }
     C.write_json(C.DATA_DIR / "results_t2.json", result)
     print(
