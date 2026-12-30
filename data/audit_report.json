@@ -1,0 +1,182 @@
+{
+  "audit": "PC-1616_dynamic_primary_source_audit",
+  "checked_by_calculation": [
+    {
+      "claim": "d=2 conjecture gives I(gamma, B) for gamma > 1/3; contrast d=3 ell=8 gamma_eff = 5/8 > 1/2 > 1/3",
+      "flagged": false,
+      "id": "AUD-01",
+      "lhs": 0.625,
+      "note": "Exact contrast: gap above Ingremeau ceiling 1/2 is +1/8; above Bourgain 1/3 is +7/24.",
+      "rel_err": 0.0,
+      "rhs": 0.625,
+      "source": "arXiv:1303.2881v1 (p. 15, Remark 1)"
+    },
+    {
+      "claim": "Strict inequality gamma < 1/2 fails already at the critical pair (d=3, ell=6) and (d=4, ell=4) where gamma_eff = 1/2",
+      "flagged": true,
+      "id": "AUD-02",
+      "lhs": 0.5,
+      "note": "Boundary saturation (gamma_eff = 1/2 exactly) before strict violation at (d=3, ell=8) and (d=4, ell=6).",
+      "rel_err": 0.0,
+      "rhs": 0.5,
+      "source": "arXiv:1712.03431v3 (p. 13, Def. 4.1(2))"
+    },
+    {
+      "claim": "Exponent window width between lower N^{l-3} and upper N^{l-7/3} equals 2/3",
+      "flagged": false,
+      "id": "AUD-03",
+      "lhs": 0.6666666666666666,
+      "note": "Cor. 1.8 allows repetitions in X_m^{(3)}(l); Theorem 1 upgrades lower bound to distinct M_E^{(3)}(l).",
+      "rel_err": 0.0,
+      "rhs": 0.6666666666666666,
+      "source": "arXiv:1708.07015 (p. 6, Cor. 1.8)"
+    },
+    {
+      "claim": "d=3 Berry-cancellation nodal-area variance constant (2/375)*G_3^2 equals 32/375",
+      "flagged": false,
+      "id": "AUD-04",
+      "lhs": 0.08533333333333333,
+      "note": "Exact match: G_3 = sqrt(4*pi)*1/(sqrt(pi)/2) = 4, G_3^2 = 16, 2*16/375 = 32/375.",
+      "rel_err": 0.0,
+      "rhs": 0.08533333333333333,
+      "source": "arXiv:1708.07015 (Prop. 1.4, p. 5) & arXiv:2007.12143v1 (Eq. 1.2, 1.6, pp. 1-2)"
+    },
+    {
+      "claim": "d=2 specialization of (d-1)/(d*(d+2)^3) reproduces KKW constant 1/128",
+      "flagged": false,
+      "id": "AUD-05",
+      "lhs": 0.0078125,
+      "note": "Matches KKW arXiv:1109.1045 / Cherubini-Laaksonen p. 1 text 'c_2 = G_2^2/128'.",
+      "rel_err": 0.0,
+      "rhs": 0.0078125,
+      "source": "arXiv:2007.12143v1 (p. 2, Eq. 1.6)"
+    },
+    {
+      "claim": "New Nov 2026 d=2 uniform L^6 bound J_3(P_n) <= C|P_n|^3 does NOT extend to d=3 (spike term >> 15)",
+      "flagged": true,
+      "id": "AUD-06",
+      "lhs": 185.86855594410633,
+      "note": "Updated 2026 literature item not yet on PC-1616 card (posted 20 Nov 2026, before 2026-11-30 check).",
+      "rel_err": 11.391237062940423,
+      "rhs": 15.0,
+      "source": "arXiv:2610.37423v2 (20 Nov 2026, Thm 1.1 p. 1)"
+    },
+    {
+      "claim": "Exact E=15 fourth moment (9.9844) exceeds asymptotic spike+bulk lower bound (finite-E major-arc & q>=2 terms positive)",
+      "flagged": false,
+      "id": "AUD-07",
+      "lhs": 9.984375,
+      "note": "Expected positive excess from q>=2 major arcs and finite-E arithmetic correlations (computed dynamically).",
+      "rel_err": 0.02636339775737094,
+      "rhs": 9.727914130429927,
+      "source": "Theorem 2 (this work) vs exact d=4 E=15 lattice shell"
+    },
+    {
+      "claim": "Sum of |X_E^{(2)}(4)| over E=5,25,65 equals 0 identically",
+      "flagged": false,
+      "id": "AUD-08",
+      "lhs": 0.0,
+      "note": "Dynamic exact enumeration check.",
+      "rel_err": 0.0,
+      "rhs": 0.0,
+      "source": "arXiv:1708.07015 (p. 7, Zygmund trick |X_m^{(2)}(4)| = 0)"
+    },
+    {
+      "claim": "Visually verified G_d = sqrt(4*pi)*Gamma((d+1)/2)/Gamma(d/2) yields G_5 = 16/3 (txtwrite dropped '/2')",
+      "flagged": false,
+      "id": "AUD-09",
+      "lhs": 5.333333333333333,
+      "note": "Also corrected txtwrite OCR misread of second author 'Laaksonen' and Bourgain p. 15 'gamma > 1/3'.",
+      "rel_err": 0.0,
+      "rhs": 5.333333333333333,
+      "source": "arXiv:2007.12143v1 (p. 1 PNG visual verification of Eq. 1.2)"
+    },
+    {
+      "claim": "Partial sum sum_{m=1}^{50} ((2m-1)!!)^{-1/(2m)} > 10 (diverging as sqrt(2*e*M))",
+      "flagged": false,
+      "id": "AUD-10",
+      "lhs": 14.445796750124629,
+      "note": "Exact Arb sum verified dynamically.",
+      "rel_err": 0.44457967501246287,
+      "rhs": 10.0,
+      "source": "Theorem 4 (Carleman condition for N(0,1) moment determinacy)"
+    }
+  ],
+  "checked_by_calculation_count": 10,
+  "flagged_count": 2,
+  "flagged_ids": [
+    "AUD-02",
+    "AUD-06"
+  ],
+  "manual_reading_only": [
+    {
+      "id": "MAN-01",
+      "scope": "Card source 1: M. Ingremeau, v3 (5 Nov 2020), Tunisian J. Math. 3 (2021) 481-515; pp. 1, 2, 4, 13 PNG-inspected.",
+      "source": "https://arxiv.org/abs/1712.03431"
+    },
+    {
+      "id": "MAN-02",
+      "scope": "Card source 2: A. Enciso, A. Garcia-Ruiz, D. Peralta-Salas, v1 (3 Feb 2025); p. 6 PNG-inspected & App. A.3 read.",
+      "source": "https://arxiv.org/abs/2502.01291"
+    },
+    {
+      "id": "MAN-03",
+      "scope": "J. Bourgain, v1 (12 Mar 2013), Isr. J. Math. 201 (2014) 611-630; p. 15 PNG-inspected (Lemma 5, Remark 1).",
+      "source": "https://arxiv.org/abs/1303.2881"
+    },
+    {
+      "id": "MAN-04",
+      "scope": "J. Buckley & I. Wigman, v3 (9 Feb 2016), Ann. Inst. Henri Poincare 17 (2016) 3027-3062; p. 23 PNG-inspected (Claim 6.3 Eq. (6.35)).",
+      "source": "https://arxiv.org/abs/1511.04382"
+    },
+    {
+      "id": "MAN-05",
+      "scope": "J. Benatar & R. W. Maffucci, v1 (23 Aug 2017), IMRN (2019); p. 6 PNG-inspected (Thm 1.6, Thm 1.7, Cor. 1.8).",
+      "source": "https://arxiv.org/abs/1708.07015"
+    },
+    {
+      "id": "MAN-06",
+      "scope": "G. Cherubini & N. Laaksonen, v1 (23 Jul 2020), Forum Math. (2022); pp. 1-2 PNG-inspected (Thm 1.1, Prop. 1.2, Eq. 1.7, Lem. 2.3).",
+      "source": "https://arxiv.org/abs/2007.12143"
+    },
+    {
+      "id": "MAN-07",
+      "scope": "A. Enciso, A. Garcia-Ruiz, D. Peralta-Salas, v1 (12 Nov 2021), IMRN 2023 (20988-21014); inverse localization on flat tori (intro read).",
+      "source": "https://arxiv.org/abs/2111.06810"
+    },
+    {
+      "id": "MAN-08",
+      "scope": "A. Garcia-Ruiz, v2 (18 Oct 2026); equivalence of local weak and Benjamini-Schramm formulations (intro & refs read).",
+      "source": "https://arxiv.org/abs/2305.14906"
+    },
+    {
+      "id": "MAN-09",
+      "scope": "G. Xie & C. Zhang, v2 (20 Nov 2026); p. 1 PNG-inspected (Thm 1.1, J_3(P_n) <= C|P_n|^3 on T^2).",
+      "source": "https://arxiv.org/abs/2610.37423"
+    },
+    {
+      "id": "MAN-10",
+      "scope": "J. Bourgain, P. Sarnak, Z. Rudnick, v3 (16 Mar 2015), Contemp. Math. (2016); PDF downloaded & extracted (context on S^2 local stats).",
+      "source": "https://arxiv.org/abs/1204.0134"
+    },
+    {
+      "id": "MAN-11",
+      "scope": "Z. Rudnick, I. Wigman, N. Yesha, v3 (12 May 2016); PDF downloaded & extracted (context on T^3 nodal intersections).",
+      "source": "https://arxiv.org/abs/1501.07410"
+    },
+    {
+      "id": "MAN-12",
+      "scope": "Official PC-1616 problem card fetched 2026-12-29 (last checked 2026-11-30, status open).",
+      "source": "https://openrsi.foundation/openrsi-physics/commons/p/PC-001616/"
+    }
+  ],
+  "manual_reading_only_count": 12,
+  "private_pdf_cache_verified_count": 11,
+  "versions": {
+    "arb_dps": "80",
+    "flint": "0.9.0",
+    "mpmath": "1.4.1",
+    "python": "3.13.18",
+    "sympy": "1.14.0"
+  }
+}

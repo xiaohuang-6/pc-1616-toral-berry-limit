@@ -1,0 +1,273 @@
+{
+  "bd_orbit_fourth_moments": [
+    {
+      "B_d_order": 8,
+      "S_d_order": 2,
+      "d": 2,
+      "excess_kurtosis_per_orbit_exact": "-3/8",
+      "excess_kurtosis_per_orbit_float": -0.375,
+      "full_orbit_m4_exact": "21/8",
+      "full_orbit_m4_float": 2.625,
+      "single_term_m4_exact": "9/4",
+      "single_term_m4_float": 2.25
+    },
+    {
+      "B_d_order": 48,
+      "S_d_order": 6,
+      "d": 3,
+      "excess_kurtosis_per_orbit_exact": "13/16",
+      "excess_kurtosis_per_orbit_float": 0.8125,
+      "full_orbit_m4_exact": "61/16",
+      "full_orbit_m4_float": 3.8125,
+      "single_term_m4_exact": "27/8",
+      "single_term_m4_float": 3.375
+    },
+    {
+      "B_d_order": 384,
+      "S_d_order": 24,
+      "d": 4,
+      "excess_kurtosis_per_orbit_exact": "291/128",
+      "excess_kurtosis_per_orbit_float": 2.2734375,
+      "full_orbit_m4_exact": "675/128",
+      "full_orbit_m4_float": 5.2734375,
+      "single_term_m4_exact": "81/16",
+      "single_term_m4_float": 5.0625
+    }
+  ],
+  "carleman_condition_normal": {
+    "checkpoints": [
+      {
+        "m": 1,
+        "partial_sum": "1.00000000000000000",
+        "ratio_to_asymp": "0.85776388496071",
+        "stirling_asymp": "1.16582199079856210",
+        "term": "1.00000000000000000"
+      },
+      {
+        "m": 5,
+        "partial_sum": "3.45956157860959073",
+        "ratio_to_asymp": "0.96673975467211",
+        "stirling_asymp": "0.521371444217943838",
+        "term": "0.504030502076298136"
+      },
+      {
+        "m": 10,
+        "partial_sum": "5.49945331641191126",
+        "ratio_to_asymp": "0.98302525507682",
+        "stirling_asymp": "0.368665283723531882",
+        "term": "0.362407284570294103"
+      },
+      {
+        "m": 20,
+        "partial_sum": "8.46566817397910080",
+        "ratio_to_asymp": "0.99142471529788",
+        "stirling_asymp": "0.260685722108971919",
+        "term": "0.258450267824110868"
+      },
+      {
+        "m": 50,
+        "partial_sum": "14.4457967501246294",
+        "ratio_to_asymp": "0.99654856717091",
+        "stirling_asymp": "0.164872127070012815",
+        "term": "0.164303081998041711"
+      }
+    ],
+    "cn01_moments_verified_r_s_0_to_3": true,
+    "diverges_rate": "sqrt(2 * e * M)",
+    "partial_sum_m1_to_50": "14.4457967501246293807287"
+  },
+  "d3_unconditional_moments_real_shells": [
+    {
+      "E": 19,
+      "N": 24,
+      "X4_over_N2": 1.25,
+      "X4_over_N_7_4": 2.766704799250804,
+      "m1": 0.0,
+      "m2": 1.0,
+      "m3": 0.0,
+      "m4": 4.125,
+      "mod8": 3,
+      "var_phi2": 3.125
+    },
+    {
+      "E": 27,
+      "N": 32,
+      "X4_over_N2": 1.5,
+      "X4_over_N_7_4": 3.5676213450081633,
+      "m1": 0.0,
+      "m2": 1.0,
+      "m3": 0.0,
+      "m4": 4.40625,
+      "mod8": 3,
+      "var_phi2": 3.40625
+    },
+    {
+      "E": 29,
+      "N": 72,
+      "X4_over_N2": 2.111111111111111,
+      "X4_over_N_7_4": 6.149562441626097,
+      "m1": 0.0,
+      "m2": 1.0,
+      "m3": 0.0,
+      "m4": 5.069444444444445,
+      "mod8": 5,
+      "var_phi2": 4.069444444444445
+    },
+    {
+      "E": 30,
+      "N": 48,
+      "X4_over_N2": 1.375,
+      "X4_over_N_7_4": 3.6192035356193544,
+      "m1": 0.0,
+      "m2": 1.0,
+      "m3": 0.0,
+      "m4": 4.3125,
+      "mod8": 6,
+      "var_phi2": 3.3125
+    },
+    {
+      "E": 41,
+      "N": 96,
+      "X4_over_N2": 2.265625,
+      "X4_over_N_7_4": 7.091789503457083,
+      "m1": 0.0,
+      "m2": 1.0,
+      "m3": 0.0,
+      "m4": 5.234375,
+      "mod8": 1,
+      "var_phi2": 4.234375
+    },
+    {
+      "E": 43,
+      "N": 24,
+      "X4_over_N2": 1.25,
+      "X4_over_N_7_4": 2.766704799250804,
+      "m1": 0.0,
+      "m2": 1.0,
+      "m3": 0.0,
+      "m4": 4.125,
+      "mod8": 3,
+      "var_phi2": 3.125
+    },
+    {
+      "E": 46,
+      "N": 48,
+      "X4_over_N2": 0.875,
+      "X4_over_N_7_4": 2.303129522666862,
+      "m1": 0.0,
+      "m2": 1.0,
+      "m3": 0.0,
+      "m4": 3.8125,
+      "mod8": 6,
+      "var_phi2": 2.8125
+    },
+    {
+      "E": 53,
+      "N": 72,
+      "X4_over_N2": 1.5555555555555556,
+      "X4_over_N_7_4": 4.531256535935019,
+      "m1": 0.0,
+      "m2": 1.0,
+      "m3": 0.0,
+      "m4": 4.513888888888889,
+      "mod8": 5,
+      "var_phi2": 3.5138888888888893
+    },
+    {
+      "E": 59,
+      "N": 72,
+      "X4_over_N2": 2.638888888888889,
+      "X4_over_N_7_4": 7.686953052032621,
+      "m1": 0.0,
+      "m2": 1.0,
+      "m3": 0.0,
+      "m4": 5.597222222222222,
+      "mod8": 3,
+      "var_phi2": 4.597222222222222
+    },
+    {
+      "E": 65,
+      "N": 96,
+      "X4_over_N2": 1.65625,
+      "X4_over_N_7_4": 5.184342671492764,
+      "m1": 0.0,
+      "m2": 1.0,
+      "m3": 0.0,
+      "m4": 4.625,
+      "mod8": 1,
+      "var_phi2": 3.625
+    },
+    {
+      "E": 77,
+      "N": 96,
+      "X4_over_N2": 1.3125,
+      "X4_over_N_7_4": 4.108347022692379,
+      "m1": 0.0,
+      "m2": 1.0,
+      "m3": 0.0,
+      "m4": 4.28125,
+      "mod8": 5,
+      "var_phi2": 3.28125
+    },
+    {
+      "E": 89,
+      "N": 144,
+      "X4_over_N2": 1.9930555555555556,
+      "X4_over_N_7_4": 6.9041469690592745,
+      "m1": 0.0,
+      "m2": 1.0,
+      "m3": 0.0,
+      "m4": 4.972222222222222,
+      "mod8": 1,
+      "var_phi2": 3.9722222222222223
+    },
+    {
+      "E": 101,
+      "N": 168,
+      "X4_over_N2": 2.2857142857142856,
+      "X4_over_N_7_4": 8.229041699836591,
+      "m1": 0.0,
+      "m2": 1.0,
+      "m3": 0.0,
+      "m4": 5.267857142857143,
+      "mod8": 5,
+      "var_phi2": 4.267857142857143
+    }
+  ],
+  "minor_arc_sufficiency_statement": "If mu_{E_{n_j}} ->* sigma_{S^{d-1}} and for every fixed K, B there exist measurable weights w_{j,K,B}: T^d -> [0,1] with int(1 - w_{j,K,B}) -> 0 such that all w-weighted joint moments of the K-cap amplitudes alpha_k(x) of degree <= B converge to the complex Gaussian moments prod_k 1_{r_k=s_k} r_k!, then sigma_{T^d}((phi_{n_j})) = {mu_Berry}.",
+  "theorem": "T4_excised_sufficiency_carleman_d3_moments_orbits",
+  "tv_stability_ball_volume_coeffs": [
+    {
+      "E_1000_R_1_vol": "7.957747154594767e-5",
+      "ball_vol_coeff_R_pow_d_E_pow_minus_d2": "0.079577471545947667884",
+      "d": 2
+    },
+    {
+      "E_1000_R_1_vol": "5.340095258899709e-7",
+      "ball_vol_coeff_R_pow_d_E_pow_minus_d2": "0.016886863940389628574",
+      "d": 3
+    },
+    {
+      "E_1000_R_1_vol": "3.166286988823055e-9",
+      "ball_vol_coeff_R_pow_d_E_pow_minus_d2": "0.0031662869888230553576",
+      "d": 4
+    },
+    {
+      "E_1000_R_1_vol": "1.699805114070967e-11",
+      "ball_vol_coeff_R_pow_d_E_pow_minus_d2": "0.00053752557388665815307",
+      "d": 5
+    },
+    {
+      "E_1000_R_1_vol": "8.398837091979034e-14",
+      "ball_vol_coeff_R_pow_d_E_pow_minus_d2": "8.3988370919790336418e-5",
+      "d": 6
+    }
+  ],
+  "versions": {
+    "arb_dps": "80",
+    "flint": "0.9.0",
+    "mpmath": "1.4.1",
+    "python": "3.13.18",
+    "sympy": "1.14.0"
+  }
+}

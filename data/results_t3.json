@@ -1,0 +1,408 @@
+{
+  "d2_rotation_dilation_checks": [
+    {
+      "N_2m": 4,
+      "N_4m": 4,
+      "N_m": 4,
+      "m": 1
+    },
+    {
+      "N_2m": 4,
+      "N_4m": 4,
+      "N_m": 4,
+      "m": 2
+    },
+    {
+      "N_2m": 8,
+      "N_4m": 8,
+      "N_m": 8,
+      "m": 5
+    },
+    {
+      "N_2m": 8,
+      "N_4m": 8,
+      "N_m": 8,
+      "m": 10
+    },
+    {
+      "N_2m": 8,
+      "N_4m": 8,
+      "N_m": 8,
+      "m": 13
+    },
+    {
+      "N_2m": 8,
+      "N_4m": 8,
+      "N_m": 8,
+      "m": 17
+    },
+    {
+      "N_2m": 12,
+      "N_4m": 12,
+      "N_m": 12,
+      "m": 25
+    }
+  ],
+  "d3_dilation_checks": [
+    {
+      "Linf_bound": 2.449489742783178,
+      "N_16m": 6,
+      "N_4m": 6,
+      "N_m": 6,
+      "m": 1
+    },
+    {
+      "Linf_bound": 3.4641016151377544,
+      "N_16m": 12,
+      "N_4m": 12,
+      "N_m": 12,
+      "m": 2
+    },
+    {
+      "Linf_bound": 2.8284271247461903,
+      "N_16m": 8,
+      "N_4m": 8,
+      "N_m": 8,
+      "m": 3
+    },
+    {
+      "Linf_bound": 4.898979485566356,
+      "N_16m": 24,
+      "N_4m": 24,
+      "N_m": 24,
+      "m": 5
+    },
+    {
+      "Linf_bound": 4.898979485566356,
+      "N_16m": 24,
+      "N_4m": 24,
+      "N_m": 24,
+      "m": 6
+    },
+    {
+      "Linf_bound": 4.898979485566356,
+      "N_16m": 24,
+      "N_4m": 24,
+      "N_m": 24,
+      "m": 11
+    },
+    {
+      "Linf_bound": 6.928203230275509,
+      "N_16m": 48,
+      "N_4m": 48,
+      "N_m": 48,
+      "m": 14
+    },
+    {
+      "Linf_bound": 6.928203230275509,
+      "N_16m": 48,
+      "N_4m": 48,
+      "N_m": 48,
+      "m": 17
+    },
+    {
+      "Linf_bound": 8.48528137423857,
+      "N_16m": 72,
+      "N_4m": 72,
+      "N_m": 72,
+      "m": 29
+    }
+  ],
+  "d4_even_dilation_checks": [
+    {
+      "E0_2m": 2,
+      "N_16E0": 24,
+      "N_4E0": 24,
+      "N_E0": 24
+    },
+    {
+      "E0_2m": 4,
+      "N_16E0": 24,
+      "N_4E0": 24,
+      "N_E0": 24
+    },
+    {
+      "E0_2m": 6,
+      "N_16E0": 96,
+      "N_4E0": 96,
+      "N_E0": 96
+    },
+    {
+      "E0_2m": 10,
+      "N_16E0": 144,
+      "N_4E0": 144,
+      "N_E0": 144
+    },
+    {
+      "E0_2m": 12,
+      "N_16E0": 96,
+      "N_4E0": 96,
+      "N_E0": 96
+    },
+    {
+      "E0_2m": 14,
+      "N_16E0": 192,
+      "N_4E0": 192,
+      "N_E0": 192
+    },
+    {
+      "E0_2m": 18,
+      "N_16E0": 312,
+      "N_4E0": 312,
+      "N_E0": 312
+    }
+  ],
+  "d4_hyperplane_checked_all_odd_E_up_to": 499,
+  "d4_hyperplane_variance_x1_quarter": [
+    {
+      "E": 7,
+      "mod8": 7,
+      "r3_E": 0,
+      "r4_E": 64,
+      "sigma2_x1_quarter_exact": "1/2",
+      "sigma2_x1_quarter_float": 0.5
+    },
+    {
+      "E": 15,
+      "mod8": 7,
+      "r3_E": 0,
+      "r4_E": 192,
+      "sigma2_x1_quarter_exact": "1/2",
+      "sigma2_x1_quarter_float": 0.5
+    },
+    {
+      "E": 21,
+      "mod8": 5,
+      "r3_E": 48,
+      "r4_E": 256,
+      "sigma2_x1_quarter_exact": "21/16",
+      "sigma2_x1_quarter_float": 1.3125
+    },
+    {
+      "E": 23,
+      "mod8": 7,
+      "r3_E": 0,
+      "r4_E": 192,
+      "sigma2_x1_quarter_exact": "1/2",
+      "sigma2_x1_quarter_float": 0.5
+    },
+    {
+      "E": 29,
+      "mod8": 5,
+      "r3_E": 72,
+      "r4_E": 240,
+      "sigma2_x1_quarter_exact": "6/5",
+      "sigma2_x1_quarter_float": 1.2
+    },
+    {
+      "E": 31,
+      "mod8": 7,
+      "r3_E": 0,
+      "r4_E": 256,
+      "sigma2_x1_quarter_exact": "1/2",
+      "sigma2_x1_quarter_float": 0.5
+    },
+    {
+      "E": 37,
+      "mod8": 5,
+      "r3_E": 24,
+      "r4_E": 304,
+      "sigma2_x1_quarter_exact": "27/19",
+      "sigma2_x1_quarter_float": 1.4210526315789473
+    },
+    {
+      "E": 199,
+      "mod8": 7,
+      "r3_E": 0,
+      "r4_E": 1600,
+      "sigma2_x1_quarter_exact": "1/2",
+      "sigma2_x1_quarter_float": 0.5
+    },
+    {
+      "E": 311,
+      "mod8": 7,
+      "r3_E": 0,
+      "r4_E": 2496,
+      "sigma2_x1_quarter_exact": "1/2",
+      "sigma2_x1_quarter_float": 0.5
+    },
+    {
+      "E": 499,
+      "mod8": 3,
+      "r3_E": 72,
+      "r4_E": 4000,
+      "sigma2_x1_quarter_exact": "241/500",
+      "sigma2_x1_quarter_float": 0.482
+    }
+  ],
+  "d4_odd_1to2_coset_checks": [
+    {
+      "N_4m": 24,
+      "N_m": 8,
+      "even_count": 8,
+      "even_fraction": 0.3333333333333333,
+      "m": 1,
+      "odd_coset_count": 16,
+      "odd_fraction": 0.6666666666666666
+    },
+    {
+      "N_4m": 96,
+      "N_m": 32,
+      "even_count": 32,
+      "even_fraction": 0.3333333333333333,
+      "m": 3,
+      "odd_coset_count": 64,
+      "odd_fraction": 0.6666666666666666
+    },
+    {
+      "N_4m": 144,
+      "N_m": 48,
+      "even_count": 48,
+      "even_fraction": 0.3333333333333333,
+      "m": 5,
+      "odd_coset_count": 96,
+      "odd_fraction": 0.6666666666666666
+    },
+    {
+      "N_4m": 192,
+      "N_m": 64,
+      "even_count": 64,
+      "even_fraction": 0.3333333333333333,
+      "m": 7,
+      "odd_coset_count": 128,
+      "odd_fraction": 0.6666666666666666
+    },
+    {
+      "N_4m": 312,
+      "N_m": 104,
+      "even_count": 104,
+      "even_fraction": 0.3333333333333333,
+      "m": 9,
+      "odd_coset_count": 208,
+      "odd_fraction": 0.6666666666666666
+    },
+    {
+      "N_4m": 288,
+      "N_m": 96,
+      "even_count": 96,
+      "even_fraction": 0.3333333333333333,
+      "m": 11,
+      "odd_coset_count": 192,
+      "odd_fraction": 0.6666666666666666
+    },
+    {
+      "N_4m": 336,
+      "N_m": 112,
+      "even_count": 112,
+      "even_fraction": 0.3333333333333333,
+      "m": 13,
+      "odd_coset_count": 224,
+      "odd_fraction": 0.6666666666666666
+    },
+    {
+      "N_4m": 576,
+      "N_m": 192,
+      "even_count": 192,
+      "even_fraction": 0.3333333333333333,
+      "m": 15,
+      "odd_coset_count": 384,
+      "odd_fraction": 0.6666666666666666
+    }
+  ],
+  "dge5_no_dilation_witnesses": [
+    {
+      "4E": 4,
+      "E": 1,
+      "d": 5,
+      "witness": [
+        1,
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "4E": 4,
+      "E": 1,
+      "d": 6,
+      "witness": [
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "4E": 4,
+      "E": 1,
+      "d": 7,
+      "witness": [
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "4E": 4,
+      "E": 1,
+      "d": 8,
+      "witness": [
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "mod4_mod8_exhaustive_checks": {
+    "d3_mod4_eq0_non_even": 0,
+    "d4_mod8_eq0_non_even": 0,
+    "d4_mod8_eq4_mixed_parity": 0,
+    "d5_mod8_eq0_non_even_count": 80
+  },
+  "non_berry_tail_separation": [
+    {
+      "Linf_phi_4a_m": "2.449489742783178",
+      "N_m": 6,
+      "berry_P_abs_gt_Linf": "0.01430587843542964",
+      "m": 1
+    },
+    {
+      "Linf_phi_4a_m": "3.464101615137755",
+      "N_m": 12,
+      "berry_P_abs_gt_Linf": "0.0005320055051392497",
+      "m": 2
+    },
+    {
+      "Linf_phi_4a_m": "2.828427124746190",
+      "N_m": 8,
+      "berry_P_abs_gt_Linf": "0.004677734981047266",
+      "m": 3
+    },
+    {
+      "Linf_phi_4a_m": "8.485281374238570",
+      "N_m": 72,
+      "berry_P_abs_gt_Linf": "2.151973671249891e-17",
+      "m": 29
+    }
+  ],
+  "theorem": "T3_dyadic_dilation_and_hyperplane_asymmetry",
+  "versions": {
+    "arb_dps": "80",
+    "flint": "0.9.0",
+    "mpmath": "1.4.1",
+    "python": "3.13.18",
+    "sympy": "1.14.0"
+  }
+}
